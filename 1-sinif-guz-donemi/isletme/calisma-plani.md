@@ -1,48 +1,34 @@
 # İşletme İlkeleri Final Çalışma Planı
 
-**İlerleme:** 0/15 konu çalışıldı · 0/220 soru çözüldü · 0/12 deneme · Hedef: her denemede 17+/20
+**İlerleme:** 0/8 ünite çalışıldı · 0/220 soru çözüldü · 0/12 deneme · Hedef: her denemede 17+/20
 
-## Konu tablosu
+## Ünite tablosu
 
-Sıra: kitaptaki konu sırası (sınavda soru sırası konuya göre sabit değil). Veriler son 11 sınavdan (2021-2026 güz + yaz, 220 soru).
+Sıra: kitabın ünite sırası. Veriler son 11 sınavdan (2021-2026 güz + yaz, 220 soru).
 
-|#| Konu | Yıllara göre (21·22·23·24·25·26, güz+yaz) | Toplam | Sınav başına | Tekrar eden | Konu çalışıldı | Soru çözüldü |
+|#| Ünite | Yıllara göre (21·22·23·24·25·26, güz+yaz) | Toplam | Sınav başına | Tekrar eden | Konu çalışıldı | Soru çözüldü |
 |:-:| -------------------------- |:-------------:|:---:|:---:|:---:|:---:|:---:|
-| 1 | Temel kavramlar | 4·2·6·5·5·4 | 26 | 2,4 | 9 | ⬜ | ⬜ |
-| 2 | İşletme çevresi | 1·3·3·4·2·3 | 16 | 1,5 | 4 | ⬜ | ⬜ |
-| 3 | Girişimcilik | 0·0·0·0·2·1 | 3 | 0,3 | 0 | ⬜ | ⬜ |
-| 4 | Hukuki yapı | 2·3·1·2·3·0 | 11 | 1,0 | 1 | ⬜ | ⬜ |
-| 5 | Kuruluş ve kapasite | 2·2·3·2·4·4 | 17 | 1,5 | 4 | ⬜ | ⬜ |
-| 6 | Büyüme ve birleşme | 4·7·7·6·5·7 | 36 | 3,3 | 13 | ⬜ | ⬜ |
-| 7 | Yönetim ve strateji | 2·7·6·3·3·4 | 25 | 2,3 | 7 | ⬜ | ⬜ |
-| 8 | Üretim | 0·1·1·1·3·2 | 8 | 0,7 | 5 | ⬜ | ⬜ |
-| 9 | Pazarlama | 1·4·4·4·1·1 | 15 | 1,4 | 4 | ⬜ | ⬜ |
-| 10 | Finans | 0·2·0·1·1·1 | 5 | 0,5 | 2 | ⬜ | ⬜ |
-| 11 | İnsan kaynakları | 1·3·2·3·3·2 | 14 | 1,3 | 9 | ⬜ | ⬜ |
-| 12 | Muhasebe ve bilgi | 0·1·2·1·0·2 | 6 | 0,5 | 4 | ⬜ | ⬜ |
-| 13 | Etik ve sosyal sorumluluk | 3·2·4·3·3·4 | 19 | 1,7 | 7 | ⬜ | ⬜ |
-| 14 | Uluslararası işletmecilik | 0·3·1·5·5·4 | 18 | 1,6 | 7 | ⬜ | ⬜ |
-| 15 | İnovasyon | 0·0·0·0·0·1 | 1 | 0,1 | 0 | ⬜ | ⬜ |
+| 1 | İşletme ve işletmecilikle ilgili kavramlar | 5·3·5·6·5·3 | 27 | 2,5 | 7 | ⬜ | ⬜ |
+| 2 | İşletme ve çevresi | 1·5·4·5·4·4 | 23 | 2,1 | 9 | ⬜ | ⬜ |
+| 3 | İşletmelerin sınıflandırılması ve türleri | 2·3·3·4·4·3 | 19 | 1,7 | 4 | ⬜ | ⬜ |
+| 4 | Sosyal sorumluluk ve iş ahlakı | 3·3·4·3·3·4 | 20 | 1,8 | 7 | ⬜ | ⬜ |
+| 5 | İşletmelerin kuruluşu | 2·3·3·1·4·3 | 16 | 1,5 | 3 | ⬜ | ⬜ |
+| 6 | İşletmelerin büyümesi | 4·7·8·6·6·7 | 38 | 3,5 | 13 | ⬜ | ⬜ |
+| 7 | Küresel çevrede işletmecilik ve rekabet | 0·3·2·5·5·4 | 19 | 1,7 | 7 | ⬜ | ⬜ |
+| 8 | İşletme fonksiyonları | 3·13·11·10·9·12 | 58 | 5,3 | 27 | ⬜ | ⬜ |
 
 ## Alt konular
 
-| Konu | Alt konular |
-| ---- | ----------- |
-| Temel kavramlar | işletmenin özellikleri, verimlilik ve ekonomiklik, biçimsel / biçimsel olmayan amaç, sistem unsurları, işletme türleri, ihtiyaç, gig ekonomisi |
-| İşletme çevresi | makro ve mikro çevre, PEST, çevresel belirsizlik, Porter'ın rekabet güçleri, paydaşlar, piyasa türleri |
-| Girişimcilik | girişimcinin özellikleri, yapılabilirlik araştırması |
-| Hukuki yapı | gerçek kişi, adi şirket, kollektif, komandit, AŞ ve Ltd, kooperatif türleri |
-| Kuruluş ve kapasite | kuruluş aşamaları, büyüklük ölçütleri, işletme ölçekleri, kapasite türleri |
-| Büyüme ve birleşme | satın alma stratejisi, kartel, yatay / dikey / çapraz birleşme, ortak girişim, konsorsiyum, centilmenlik anlaşması, küçülme, yaşam evreleri |
-| Yönetim ve strateji | yönetim teorileri, yönetim fonksiyonları, yönetici becerileri, misyon, örgüt kültürü, SWOT, stratejik hedef alanları, rekabet stratejileri |
-| Üretim | üretim ve pazarlama ilişkisi, tedarik zinciri |
-| Pazarlama | pazar araştırması, talep tahmini yöntemleri (Delphi, regresyon, korelasyon), niş pazar |
-| Finans | finansal fonksiyonlar, aktiflerin yönetimi, başabaş analizi |
-| İnsan kaynakları | performans değerlemesi, İK faaliyetleri |
-| Muhasebe ve bilgi | muhasebe faaliyetleri, net satış hasılatı |
-| Etik ve sosyal sorumluluk | klasik ve modern yaklaşım, iş ahlakı konuları, sosyal sorumluluk alanları, deontolojik ve teleolojik yaklaşım |
-| Uluslararası işletmecilik | küreselleşmenin dönemleri, boyutları ve nedenleri, WTO, dış pazara açılma, küresel stratejiler |
-| İnovasyon | inovasyonun tanımı |
+| Ünite | Sınavda çıkan konular | Kitapta var, sınavda hiç çıkmadı |
+| ----- | --------------------- | -------------------------------- |
+| İşletme ve işletmecilikle ilgili kavramlar | ihtiyaç, verimlilik, ekonomiklik, piyasa türleri, sistem unsurları ve girdiler, biçimsel / biçimsel olmayan amaçlar, yönetim teorileri, girişimci ve yönetici | günümüz gelişmeleri (dijitalleşme, rekabet), kârlılık, fonksiyonlara genel bakış |
+| İşletme ve çevresi | PEST, mikro çevre ve tedarikçiler, faiz, Porter'ın rekabet güçleri, çevresel belirsizlik ve uyum, statik çevre, örgüt kültürü, SWOT, Delphi ve senaryo | küresel çevre ve teknoloji, basit-karmaşık çevre |
+| İşletmelerin sınıflandırılması ve türleri | ürün üreten işletme, sınıflandırma ve büyüklük ölçütleri, orta ölçekli işletme, gerçek kişi, adi şirket, kollektif, komandit, sermaye şirketleri, kooperatif türleri | mülkiyete göre türler, emek/sermaye yoğun işletmeler, hizmet ve ticaret işletmeleri |
+| Sosyal sorumluluk ve iş ahlakı | klasik ve modern yaklaşım, paydaş teorisi, sosyal sorumluluk konuları, pazar ve rekabetle ilgili iş ahlakı, işletme dışı ahlak konuları, deontolojik yaklaşım, etik | işletme içi iş ahlakı konuları, teleolojik yaklaşım |
+| İşletmelerin kuruluşu | yatırım düşüncesi, yapılabilirlik araştırması, ekonomik ve teknik araştırma, kapasite türleri, sabit yatırım | finansal ve yasal araştırma, kuruluş yeri, yatırım değerlendirme ve karar |
+| İşletmelerin büyümesi | satın alma aşamaları, kartel ve türleri, yatay / dikey / çapraz birleşme, ortak girişim, konsorsiyum, centilmenlik anlaşması, küçülme, yaşam evreleri, küçük işletmelerde büyüme, büyüme stratejileri | büyümenin yararları ve zorlukları, büyüklüğün ölçülmesi, birleşmelerin yararları |
+| Küresel çevrede işletmecilik ve rekabet | küreselleşmenin boyutları, nedenleri ve tarihsel süreci, WTO, dış pazara itici faktörler, küresel işletme, korumalı nişler, rekabet gücü, genel rekabet stratejileri | küreselleşmenin sonuçları, strateji geliştirme süreci, stratejilerin fayda ve sakıncaları |
+| İşletme fonksiyonları | yönetim (misyon, stratejik hedefler, yöneltme, kontrol, yönetici becerileri), üretim ve tedarik zinciri, pazarlama (pazar araştırması, talep tahmini, niş pazar), finansman ve başabaş, İK ve performans değerlemesi, muhasebe faaliyetleri, net satış, inovasyon, gig ekonomisi | planlama ve örgütleme ayrıntısı, halkla ilişkiler, endüstriyel ilişkiler, iş güvenliği, ücret yönetimi |
 
 ## Denemeler
 
@@ -63,16 +49,16 @@ Sıra: kitaptaki konu sırası (sınavda soru sırası konuya göre sabit değil
 
 ## Günlük plan (~6 gün, günde 40-50 dk)
 
-Her gün: konuyu öğren → mini test → bankadan o konunun soruları.
+Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 
-| Gün | Konu |
-| --- | ---- |
-| 1 | Temel kavramlar, İşletme çevresi, Girişimcilik, Hukuki yapı |
-| 2 | Kuruluş ve kapasite, Büyüme ve birleşme |
-| 3 | Yönetim ve strateji, Üretim, Pazarlama, Finans |
-| 4 | İnsan kaynakları, Muhasebe ve bilgi, Etik ve sosyal sorumluluk, Uluslararası işletmecilik, İnovasyon |
+| Gün | Ünite |
+| --- | ----- |
+| 1 | İşletme ve işletmecilikle ilgili kavramlar, İşletme ve çevresi |
+| 2 | İşletmelerin sınıflandırılması ve türleri, Sosyal sorumluluk ve iş ahlakı, İşletmelerin kuruluşu |
+| 3 | İşletmelerin büyümesi, Küresel çevrede işletmecilik ve rekabet |
+| 4 | İşletme fonksiyonları |
 | 5 | Deneme: çıkmış sınavlar (20 soru / 30 dk) |
-| 6 | Karışık deneme + zayıf konuların tekrarı |
+| 6 | Karışık deneme + zayıf ünitelerin tekrarı |
 
 ## Özet kartı (soru kalıbı → cevap)
 
@@ -87,36 +73,44 @@ Her gün: konuyu öğren → mini test → bankadan o konunun soruları.
 - Muhasebe faaliyeti DEĞİL → **fon tedariki** (finansın işi). İK faaliyeti DEĞİL → **aktiflerin yönetimi** (finansın işi)
 - Sabit+değişken gider, kısa dönem kârlılık analizi → **başabaş noktası analizi**
 
-**Temel kavramlar:**
+**İşletme ve işletmecilikle ilgili kavramlar**
 - Resmi belgelerde açıklanan amaç → **biçimsel**. Açıklanmayan → **biçimsel olmayan**
 - İşletmenin özelliği DEĞİL → **tek varlık sebebi kurucuların ihtiyacıdır**
 - Sistemin temel unsuru DEĞİL → **insan** (temel unsurlar: girdi, süreç, çıktı, geri bildirim). Girdi DEĞİL → **ödemeler**
-- Yöntem, teknik ve ilkeler → **kavramsal unsur**. Elle tutulur ürün → **ürün üreten işletme**. Şekil değiştirerek üretim → **imalat**
-- Ticari değeri olan yenilik → **inovasyon**. Kısa vadeli serbest işler → **gig ekonomisi**
-- Brüt satış − indirimler → **net satış hasılatı**
+- Yöntem, teknik ve ilkeler → **kavramsal unsur**
+- İnsan unsurunu göz ardı eden teori → **klasik**. Durumsallık + sistem → **modern**. "Tek doğru yok" → **durumsallık**
 
-**İşletme çevresi:**
+**İşletme ve çevresi**
 - PEST'te DEĞİL → **küresel çevre**. İç çevre → **örgüt kültürü**. Makro çevre → **politik-yasal**
 - Bilgi ve kaynak eksikliği → **çevresel belirsizlik**. Belirsizliği azaltmak için → **esnek ve organik yapı**. Değişmeyen koşullar → **statik çevre**
 - Sermayenin getirisi → **faiz**. Girdi satın alınan kişi/kurumlar → **tedarikçiler**
 - Porter rekabet gücü DEĞİL → **yöneticilerin pazarlık gücü**. Piyasa türü DEĞİL → **sınırsız rekabet**
 - Paydaş + iktisat/ahlak uyumu → **araçsal paydaş teorisi**
+- Değerler, ritüeller, semboller → **örgüt kültürü**
 
-**Hukuki yapı:**
+**İşletmelerin sınıflandırılması ve türleri**
+- Elle tutulur ürün → **ürün üreten işletme**. Şekil değiştirerek üretim → **imalat**
+- Büyüklükte niceliksel ölçüt → **pazar payı**
 - Tüm ortaklar sınırsız sorumlu → **kollektif**. Sorumluluğu sermayesiyle sınırlı ortak → **komanditer**
 - Sözlü ya da yazılı sözleşme → **adi şirket** (şahıs işletmesi). Sermaye şirketleri → **AŞ, Ltd**
 - Kooperatif türleri: ortaklara ucuz satış → **tüketim**, konut → **yapı**
 - Anne karnından ölüme → **gerçek kişi**
 
-**Kuruluş ve kapasite (DİKKAT, birbirine çok benziyor):**
+**Sosyal sorumluluk ve iş ahlakı**
+- Müşteri birinci derecede önemli; tüketici ve çevre baskısı dönemi → **modern yaklaşım**
+- Yöneticinin görevi ortağa kâr kazandırmak (Friedman) → **klasik yaklaşım**
+- Pazar/rekabet ile ilgili iş ahlakı DEĞİL → **ödüllendirme**. İşletme DIŞI ahlak konusu → **yasal faktörler**
+- Sosyal sorumluluk konusu DEĞİL → **kendine karşı / ailelerine**
+- Kural yaklaşımı → **deontolojik** (sonuç yaklaşımı ise teleolojik)
+
+**İşletmelerin kuruluşu (kapasite türleri birbirine çok benziyor)**
 - Hiç aksama yok + nitelikli işgücü + EN YÜKSEK → **teorik (maksimum)**
 - Birim zamanda, veri makine/donanımla EN YÜKSEK → **fiziksel** (21y-14)
 - Teknik değişmezken minimum maliyet → **ekonomik**
 - Fiili kapasite > pratik kapasite → **zorlanmış**
-- Büyüklükte niceliksel ölçüt → **pazar payı**
 - Kuruluşta ilk aşama → **yatırım düşüncesi**. Yapılabilirlik araştırmasının amacı → **en kârlı yatırımı seçmek**. Kuruluş harcamalarının toplamı → **sabit yatırım tutarı**
 
-**Büyüme ve birleşme:**
+**İşletmelerin büyümesi**
 - Aynı sektör, piyasa payı çoğunluğu, rekabeti sınırlama → **kartel**. Kartel türü DEĞİL → **alış karteli**
 - Rakip veya benzer ürün (ör. iki banka) → **yatay**. Biri diğerinin tedarikçisi → **dikey**. Farklı ürünler → **çapraz**
 - Yeni ortak işletme kurmak → **ortak girişim**. Bağımsızlık korunur, geçici, belirli iş → **konsorsiyum**
@@ -126,32 +120,24 @@ Her gün: konuyu öğren → mini test → bankadan o konunun soruları.
 - Küçük işletme büyümesinde işletmeye ÖZGÜ değişken → **işletmenin yaşı**. Diğer değişkenler → **girişimcinin özellikleri**
 - Yaşam evresi DEĞİL → **gençleşme**
 
-**Yönetim ve strateji:**
-- İnsan unsurunu göz ardı eden teori → **klasik**. Durumsallık + sistem → **modern**. "Tek doğru yok" → **durumsallık**
-- Bütünü görme → **kavramsal yetenek**. Uzmanlık alanı bilgisi → **teknik beceri**
-- Varlık nedeni + iş felsefesi + fark → **misyon**. Değerler, ritüeller, semboller → **örgüt kültürü**
-- Stratejik hedef alanı DEĞİL → **vergiler / etik**. Genel rekabet stratejisi DEĞİL → **internet ekonomisi**
-- Geri bildirimi izleyip değerlendirme → **kontrol**. Örgütlenenleri harekete geçirme → **yönlendirme**
-
-**Pazarlama:**
-- Uzmanlara yazılı başvuru, uzlaşma → **Delphi**. Diğer değişkenleri de kullanan tahmin → **nedensel (regresyon)**. İlişkinin derecesi → **korelasyon**. Talep tahmini aşaması DEĞİL → **yöneticinin belirlenmesi**
-
-**Etik ve sosyal sorumluluk:**
-- Müşteri birinci derecede önemli; tüketici ve çevre baskısı dönemi → **modern yaklaşım**
-- Yöneticinin görevi ortağa kâr kazandırmak (Friedman) → **klasik yaklaşım**
-- Pazar/rekabet ile ilgili iş ahlakı DEĞİL → **ödüllendirme**. İşletme DIŞI ahlak konusu → **yasal faktörler**
-- Sosyal sorumluluk konusu DEĞİL → **kendine karşı / ailelerine**
-- Kural yaklaşımı → **deontolojik** (sonuç yaklaşımı ise teleolojik)
-
-**Uluslararası işletmecilik:**
+**Küresel çevrede işletmecilik ve rekabet**
 - Küreselleşmenin ilk dönemi → **denizcilik**. Temel nedeni DEĞİL → **Amerika'nın keşfi**. Boyutu → **siyasal**
 - Mal ve hizmetin sınır ötesi hareketi → **ticari küreselleşme**. GATT'tan doğan, 1995 → **WTO**
 - Dış pazara İTİCİ faktör → **iç piyasanın yetersizliği**. Rekabette işletme DIŞI faktör → **ekonomik istikrar, devletin yeri**
-- Dünyayı tek pazar görmek → **küresel işletme**
+- Dünyayı tek pazar görmek → **küresel işletme**. Genel rekabet stratejisi DEĞİL → **internet ekonomisi**
+
+**İşletme fonksiyonları**
+- Bütünü görme → **kavramsal yetenek**. Uzmanlık alanı bilgisi → **teknik beceri**
+- Varlık nedeni + iş felsefesi + fark → **misyon**. Stratejik hedef alanı DEĞİL → **vergiler / etik**
+- Geri bildirimi izleyip değerlendirme → **kontrol**. Örgütlenenleri harekete geçirme → **yönlendirme**
+- Uzmanlara yazılı başvuru, uzlaşma → **Delphi**. Diğer değişkenleri de kullanan tahmin → **nedensel (regresyon)**. İlişkinin derecesi → **korelasyon**. Talep tahmini aşaması DEĞİL → **yöneticinin belirlenmesi**
+- Ticari değeri olan yenilik → **inovasyon**. Kısa vadeli serbest işler → **gig ekonomisi**
+- Brüt satış − indirimler → **net satış hasılatı**
 
 ## Notlar
 
 - Sınav tamamen sözel. Hesap yok, tanım ve "hangisi DEĞİL" soruları var. İptal yok.
 - Tekrar oranı çok yüksek: 220 sorunun 77'si daha önce çıkmış bir sorunun aynısı ya da çok benzeri.
 - En çok tekrar edenler: satın almada DEĞİL (7 kez), SWOT (7 kez), performans değerlemesi (7 kez), korumalı nişler (6 kez), verimlilik (6 kez), üretime yön veren = pazarlama (5 kez), tedarik zinciri (5 kez), İK'da "aktiflerin yönetimi" yer almaz (4 kez), muhasebede "fon tedariki" DEĞİL (4 kez).
-- Sınav dağılımı (20 soru): Büyüme ve birleşme 3 · Temel kavramlar 2 · Yönetim ve strateji 2 · Etik ve sosyal sorumluluk 2 · Uluslararası işletmecilik 2 · Kuruluş ve kapasite 2 · İşletme çevresi 2 · Pazarlama 1 · İnsan kaynakları 2 · Hukuki yapı 1 · Üretim / Finans / Muhasebe 1.
+- "Sınav başına" sütunu, 20 soruluk bir sınavda o üniteden ortalama kaç soru geldiğini gösterir. İşletme fonksiyonları tek başına sınavın dörtte birini oluşturuyor.
+- Soru bankasındaki kodlar üniteye birebir denk gelmiyor; her soru içeriğine göre üniteye atandı (örneğin SWOT Ünite 2'de, misyon ve stratejik hedefler Ünite 8'de).

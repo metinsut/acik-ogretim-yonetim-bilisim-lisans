@@ -1,38 +1,34 @@
 # MAT-I Final Çalışma Planı
 
-**İlerleme:** 3/10 konu çalışıldı · 0/98 soru çözüldü · 0/6 deneme · Hedef: her denemede 17+/20
+**İlerleme:** 4/8 ünite çalışıldı · 21/98 soru çözüldü · 0/6 deneme · Hedef: her denemede 17+/20
 
-## Konu tablosu
+## Ünite tablosu
 
-Sıra: sınavdaki soru sırası. Veriler son 5 sınavdan (2022-2026, toplam 98 soru).
+Sıra: kitabın ünite sırası. Veriler son 5 sınavdan (2022-2026, toplam 98 soru).
 
-|#| Konu | Sınavda soru no | Yıllara göre (22·23·24·25·26) | Toplam | Sınav başına | Tekrar eden | Konu çalışıldı | Soru çözüldü |
+|#| Ünite | Sınavda soru no | Yıllara göre (22·23·24·25·26) | Toplam | Sınav başına | Tekrar eden | Konu çalışıldı | Soru çözüldü |
 |:-:| -------------------------- |:-----:|:---------:|:---:|:---:|:---:|:---:|:---:|
-| 1 | Kümeler | 1-5 | 0·1·1·1·1 | 4 | 0,8 | 0 | ✅ | ⬜ |
-| 2 | Sayılar | 1-5 | 2·2·2·1·1 | 8 | 1,6 | 0 | ✅ | ⬜ |
-| 3 | Fonksiyonlar | 1-5 | 1·1·1·3·3 | 9 | 1,8 | 0 | ✅ | ⬜ |
-| 4 | Denklemler | 1-10 | 1·2·1·1·0 | 5 | 1,0 | 0 | ⬜ | ⬜ |
-| 5 | Limit | 6-9 | 1·2·1·2·2 | 8 | 1,6 | 2 | ⬜ | ⬜ |
-| 6 | Türev | 6-9 | 2·2·3·2·2 | 11 | 2,2 | 1 | ⬜ | ⬜ |
-| 7 | Matrisler | 10-13 | 3·2·3·2·3 | 13 | 2,6 | 2 | ⬜ | ⬜ |
-| 8 | Determinant | 10-13 | 1·1·1·1·1 | 5 | 1,0 | 1 | ⬜ | ⬜ |
-| 9 | Çok değişkenli fonksiyonlar | 14-16 | 4·3·2·3·3 | 15 | 3,0 | 2 | ⬜ | ⬜ |
-| 10 | Ekonomi uygulamaları | 17-20 | 4·4·4·4·4 | 20 | 4,0 | 3 | ⬜ | ⬜ |
+| 1 | Kümeler ve sayılar | 1-5 | 1·2·2·1·2 | 8 | 1,6 | 0 | ✅ | ✅ |
+| 2 | Fonksiyonlar | 1-5 | 1·1·1·1·1 | 5 | 1,0 | 0 | ✅ | ✅ |
+| 3 | Polinom fonksiyonlar | 1-13 | 1·2·1·3·1 | 8 | 1,6 | 0 | ✅ | ✅ |
+| 4 | Üstel ve logaritmik fonksiyonlar | 1-5 | 1·1·1·1·1 | 5 | 1,0 | 0 | ✅ | ⬜ |
+| 5 | Limit, süreklilik ve türev | 6-9 | 3·4·4·4·4 | 19 | 3,8 | 3 | ⬜ | ⬜ |
+| 6 | Matrisler ve doğrusal denklem sistemleri | 10-13 | 4·3·4·3·4 | 18 | 3,6 | 3 | ⬜ | ⬜ |
+| 7 | Çok değişkenli fonksiyonlar | 14-16 | 4·3·2·3·3 | 15 | 3,0 | 2 | ⬜ | ⬜ |
+| 8 | İktisadi uygulamalar | 17-20 | 4·4·4·4·4 | 20 | 4,0 | 3 | ⬜ | ⬜ |
 
 ## Alt konular
 
-| Konu | Alt konular |
-| ---- | ----------- |
-| Kümeler | kesişim (∩), birleşim (∪), alt küme sayısı C(n,r) |
-| Sayılar | kesir → ondalık/yüzde, üslü sayılar, yarılanma, logaritma kuralları, rasyonel sayılar |
-| Fonksiyonlar | bileşke (f∘g), f+g ve f/g, polinom ve derecesi, üstel fonksiyon, görüntü kümesi, ters fonksiyon |
-| Denklemler | eğim, 2 bilinmeyenli denklem sistemi, eşitsizlik |
-| Limit | x'i yerine koyma (belirsizlik hiç çıkmadı) |
-| Türev | kuvvet kuralı, bölüm kuralı, ikinci türev f'', teğet eğimi = f'(a) |
-| Matrisler | toplama/çıkarma, skalerle çarpım, matris çarpımı, eşitlik, aij, köşegen, birim matris |
-| Determinant | 2x2: ad − bc, 3x3: Sarrus (bir kez çıktı) |
-| Çok değişkenli fonksiyonlar | f(a,b) hesaplama, kısmi türev fx ve fy, fxx, fyy, fxy |
-| Ekonomi uygulamaları | başabaş noktası ve fiyatı, R/C/P fonksiyonları, marjinal gelir/maliyet/kâr, arz-talep dengesi, talep doğrusu |
+| Ünite | Sınavda çıkan konular | Kitapta var, sınavda hiç çıkmadı |
+| ----- | --------------------- | -------------------------------- |
+| Kümeler ve sayılar | kesişim (∩), birleşim (∪), alt küme sayısı C(n,r), kesir → ondalık/yüzde, üslü sayılar, rasyonel sayılar | – |
+| Fonksiyonlar | bileşke (f∘g), f+g ve f/g, görüntü kümesi, ters fonksiyon | – |
+| Polinom fonksiyonlar | polinom ve derecesi, doğrunun eğimi, iki doğrunun kesişimi, 2 bilinmeyenli denklem sistemi, eşitsizlik | paraboller, 2. derece denklemler |
+| Üstel ve logaritmik fonksiyonlar | üstel fonksiyon, logaritma kuralları, yarılanma | – |
+| Limit, süreklilik ve türev | limit (x'i yerine koyma), kuvvet kuralı, bölüm kuralı, ikinci türev f'', teğet eğimi = f'(a) | süreklilik |
+| Matrisler ve doğrusal denklem sistemleri | toplama/çıkarma, skalerle çarpım, matris çarpımı, eşitlik, aij, köşegen, birim matris, determinant (2x2, bir kez 3x3) | – |
+| Çok değişkenli fonksiyonlar | f(a,b) hesaplama, kısmi türev fx ve fy, fxx, fyy, fxy | grafikler, yerel maksimum ve minimum, en küçük kareler ve regresyon |
+| İktisadi uygulamalar | piyasa dengesi, talep doğrusu, başabaş noktası ve fiyatı, R/C/P fonksiyonları, marjinal gelir/maliyet/kâr | esneklik, çok değişkenli fonksiyonların iktisadi uygulamaları |
 
 ## Denemeler
 
@@ -47,46 +43,51 @@ Sıra: sınavdaki soru sırası. Veriler son 5 sınavdan (2022-2026, toplam 98 s
 
 ## Günlük plan (~7 gün, günde 45-60 dk)
 
-Her gün: konuyu öğren → mini test → bankadan o konunun soruları.
+Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 
-| Gün | Konu |
-| --- | ---- |
-| 1 | Kümeler ✅, Sayılar ✅, Fonksiyonlar ✅, Denklemler |
-| 2 | Limit, Türev |
-| 3 | Matrisler, Determinant |
+| Gün | Ünite |
+| --- | ----- |
+| 1 | Kümeler ve sayılar ✅, Fonksiyonlar ✅, Polinom fonksiyonlar ✅, Üstel ve logaritmik fonksiyonlar ✅ |
+| 2 | Limit, süreklilik ve türev |
+| 3 | Matrisler ve doğrusal denklem sistemleri |
 | 4 | Çok değişkenli fonksiyonlar |
-| 5 | Ekonomi uygulamaları |
+| 5 | İktisadi uygulamalar |
 | 6 | Deneme: çıkmış sınavlar (20 soru / 30 dk) |
-| 7 | Karışık deneme + zayıf konuların tekrarı |
+| 7 | Karışık deneme + zayıf ünitelerin tekrarı |
 
 ## Formül kartı (özet)
 
-**Kümeler**
+**Kümeler ve sayılar**
 - n elemanlı kümenin r elemanlı alt küme sayısı: C(n,r)
-
-**Sayılar**
-- log: logₐ(bⁿ) = n·logₐb · logₐx = n ⇒ x = aⁿ · (a/b)⁻ⁿ = (b/a)ⁿ
-- Yarılanma: kalan = başlangıç / 2^(t/T)
+- (a/b)⁻ⁿ = (b/a)ⁿ
 
 **Fonksiyonlar**
 - (f∘g)(x) = f(g(x)), içten dışa
-- Polinomda üsler doğal sayıdır (√x, 1/x yok). Derece = en büyük üs; çarpımda üsler toplanır; sabitin derecesi 0.
-- Üstel = aˣ (6⁶ sabittir, üstel değil)
 
-**Türev**
+**Polinom fonksiyonlar**
+- Polinomda üsler doğal sayıdır (√x, 1/x yok). Derece = en büyük üs; çarpımda üsler toplanır; sabitin derecesi 0.
+- Doğru y = mx + n → eğim m · iki doğrunun kesişimi: y'leri eşitle, x'i bul, y'yi hesapla
+- 2 bilinmeyenli sistem: denklemleri taraf tarafa çıkar/topla, bir bilinmeyeni yok et
+- Eşitsizlik: denklem gibi çöz; negatif sayıyla çarp/bölersen yön değişir · < açık aralık ( ), ≤ kapalı [ ]
+
+**Üstel ve logaritmik fonksiyonlar**
+- Üstel = aˣ (6⁶ sabittir, üstel değil)
+- log: logₐ(bⁿ) = n·logₐb · logₐx = n ⇒ x = aⁿ
+- Yarılanma: kalan = başlangıç / 2^(t/T)
+
+**Limit, süreklilik ve türev**
+- Limit: x'i yerine koy.
 - (xⁿ)' = n·xⁿ⁻¹ · (u/v)' = (u'v − uv')/v² · teğet eğimi = f'(a)
 
-**Matrisler**
+**Matrisler ve doğrusal denklem sistemleri**
 - Matris çarpımı: satır × sütun
 - Birim matris: köşegen 1, gerisi 0 · köşegen: a11, a22, a33
-
-**Determinant**
 - det[[a,b],[c,d]] = ad − bc · 3x3: Sarrus
 
 **Çok değişkenli fonksiyonlar**
 - fx alırken y sabit · fxy = önce x'e, sonra y'ye göre türev
 
-**Ekonomi uygulamaları**
+**İktisadi uygulamalar**
 - Başabaş: x = Sabit / (Fiyat − Değişken) · başabaş fiyatı: p = Değişken + Sabit/x
 - R(x) = p·x · C(x) = Sabit + Değişken·x · P(x) = R − C · marjinal = türev (R', C', P')
 - Piyasa fiyatı: arz = talep → x'i bul, p'yi hesapla. Denge noktası = (x, p).
@@ -94,7 +95,8 @@ Her gün: konuyu öğren → mini test → bankadan o konunun soruları.
 
 ## Notlar
 
-- **Tekrar eden soru çiftleri:** 26-7 = 24-9, 26-13 = 24-10, 26-10 = 24-12, 26-20 = 22-19, 25-7 = 23-9, 25-9 = 22-7, 25-15 = 23-16, 24-18 = 22-20, 24-19 = 22-18, 24-14 = 22-13, 25-11 = 23-10. Konuyu öğrendikten sonra çıkmış sınavlar iyi bir sağlama olur.
-- Sorular kolay ve hesap ağırlıklı; kitap okumaya gerek yok.
-- Ekonomi uygulamaları + Çok değişkenli fonksiyonlar + Matrisler + Determinant = 53/98 (%54).
-- Sınav dağılımı (20 soru): Kümeler/Sayılar/Fonksiyonlar/Denklemler 5, Limit/Türev 4, Matrisler/Determinant 4, Çok değişkenli fonksiyonlar 3, Ekonomi uygulamaları 4.
+- **Tekrar eden soru çiftleri:** 26-7 = 24-9, 26-13 = 24-10, 26-10 = 24-12, 26-20 = 22-19, 25-7 = 23-9, 25-9 = 22-7, 25-15 = 23-16, 24-18 = 22-20, 24-19 = 22-18, 24-14 = 22-13, 25-11 = 23-10. Üniteyi öğrendikten sonra çıkmış sınavlar iyi bir sağlama olur.
+- Sorular kolay ve hesap ağırlıklı.
+- Sınav dağılımı (20 soru): Ünite 1-4 birlikte 5 soru (sorular 1-5), Limit, süreklilik ve türev 4, Matrisler ve doğrusal denklem sistemleri 4, Çok değişkenli fonksiyonlar 3, İktisadi uygulamalar 4.
+- Polinom fonksiyonlar ünitesinin doğru ve denklem soruları 1-5 dışına da çıkıyor (25-10, 23-13); tablodaki "1-13" bu yüzden.
+- Soru bankasındaki kodların ünite karşılığı: KUM ve SAY (logaritma hariç) → Ünite 1 · FON (polinom ve üstel hariç) → Ünite 2 · FON polinom + DOG → Ünite 3 · FON üstel + SAY logaritma/yarılanma → Ünite 4 · LIM + TUR → Ünite 5 · MAT + DET → Ünite 6 · COK → Ünite 7 · EKO → Ünite 8.

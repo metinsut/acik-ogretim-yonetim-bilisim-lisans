@@ -4,7 +4,7 @@ PDF'leri tekrar okuma (pahalı); metin bankasını kullan. Kitap PDF'ini yalnız
 
 ## Her ders için dosyalar (`1-sinif-guz-donemi/<ders>/`)
 - `soru-bankasi.md`: `ID|KONU|soru|şıklar|cevap|ipucu` (ID=yıl-no, yaz sınavı için `y` ekle: `24y-5`). Başta konu kodları listesi.
-- `calisma-plani.md`: İlerleme satırı; konu sırasına göre konu tablosu (yıllara göre soru, toplam, sınav başına, tekrar eden, Konu çalışıldı ⬜/✅, Soru çözüldü ⬜/✅ — hücrelerde detay yok); alt konular; denemeler (tarih/puan); günlük plan; formül/özet kartı; notlar (analiz, sınav dağılımı). Konu adları kodsuz, tek ve net. Konu çalışılınca/sorular çözülünce tabloyu ve İlerleme satırını güncelle.
+- `calisma-plani.md`: İlerleme satırı; kitabın ünite sırasına göre ünite tablosu (yıllara göre soru, toplam, sınav başına, tekrar eden, Konu çalışıldı ⬜/✅, Soru çözüldü ⬜/✅ — hücrelerde detay yok); alt konular (sınavda çıkan / kitapta var ama sınavda çıkmayan); denemeler (tarih/puan); günlük plan; formül/özet kartı; notlar (analiz, sınav dağılımı). Ünite adları kitaptaki gibi, kodsuz. Ünite çalışılınca/sorular çözülünce tabloyu ve İlerleme satırını güncelle.
 - `yanlislar.md`: `tarih|ID|verilen|doğru` (yoksa oluştur).
 
 Durum: mat ✅ · muhasebe ✅ · isletme ✅ · iktisat ✅ · bilisim ✅
