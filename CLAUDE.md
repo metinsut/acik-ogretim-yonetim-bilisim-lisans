@@ -4,7 +4,7 @@ PDF'leri tekrar okuma (pahalı); metin bankasını kullan. Kitap PDF'ini yalnız
 
 ## Her ders için dosyalar (`1-sinif-guz-donemi/<ders>/`)
 - `soru-bankasi.md`: `ID|KONU|soru|şıklar|cevap|ipucu` (ID=yıl-no, yaz sınavı için `y` ekle: `24y-5`). Başta konu kodları listesi.
-- `calisma-plani.md`: konu analizi (soru sayısı, sınavdaki yeri, tekrar eden sorular), formül/ezber kartı, günlük plan, komutlar.
+- `calisma-plani.md`: İlerleme satırı; konu sırasına göre konu tablosu (yıllara göre soru, toplam, sınav başına, tekrar eden, Konu çalışıldı ⬜/✅, Soru çözüldü ⬜/✅ — hücrelerde detay yok); alt konular; denemeler (tarih/puan); günlük plan; formül/özet kartı; notlar (analiz, sınav dağılımı). Konu adları kodsuz, tek ve net. Konu çalışılınca/sorular çözülünce tabloyu ve İlerleme satırını güncelle.
 - `yanlislar.md`: `tarih|ID|verilen|doğru` (yoksa oluştur).
 
 Durum: mat ✅ · muhasebe ✅ · isletme ✅ · iktisat ✅ · bilisim ✅
@@ -26,6 +26,6 @@ Durum: mat ✅ · muhasebe ✅ · isletme ✅ · iktisat ✅ · bilisim ✅
 2. Bankadan o konudaki soruları göster + her birinin püf noktası.
 3. 1 çözümlü örnek (adım adım).
 4. Aynı kalıpta 2-3 yeni soru sor, cevabı kontrol et, yanlışta nerede takıldığını göster.
-5. Ezber kısmını 1-2 satırla `calisma-plani.md` formül kartına ekle.
+5. Ezber kısmını 1-2 satırla `calisma-plani.md` formül/özet kartına ekle.
 - "daha basit anlat" → lise seviyesinden başla. "<konu> testi yap" → 5 soruluk mini test.
 - İlişkili konuları birlikte anlatabilirsin (örn. polinom + türev + teğet).
