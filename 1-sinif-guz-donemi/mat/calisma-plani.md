@@ -1,6 +1,8 @@
 # MAT-I Final Çalışma Planı
 
-**İlerleme:** 4/8 ünite çalışıldı · 21/98 soru çözüldü · 0/6 deneme · Hedef: her denemede 17+/20
+**İlerleme:** 7/8 ünite çalışıldı · 45/98 soru çözüldü · 0/6 deneme · Hedef: her denemede 17+/20
+
+**Kaldığın yer (25.12.2026):** Son ünite olan Ünite 8'in görselleri hazır (`iktisadi-gorsel/`), sırada onu çalışmak var. Bekleyen sorular: Ünite 6 (`matris-gorsel/`, 8. görsel), Ünite 7 (`cok-degiskenli-gorsel/`, 7. görsel), Ünite 8 (`iktisadi-gorsel/`, 8. görsel). Sonra: denemeler.
 
 ## Ünite tablosu
 
@@ -11,10 +13,10 @@ Sıra: kitabın ünite sırası. Veriler son 5 sınavdan (2022-2026, toplam 98 s
 | 1 | Kümeler ve sayılar | 1-5 | 1·2·2·1·2 | 8 | 1,6 | 0 | ✅ | ✅ |
 | 2 | Fonksiyonlar | 1-5 | 1·1·1·1·1 | 5 | 1,0 | 0 | ✅ | ✅ |
 | 3 | Polinom fonksiyonlar | 1-13 | 1·2·1·3·1 | 8 | 1,6 | 0 | ✅ | ✅ |
-| 4 | Üstel ve logaritmik fonksiyonlar | 1-5 | 1·1·1·1·1 | 5 | 1,0 | 0 | ✅ | ⬜ |
-| 5 | Limit, süreklilik ve türev | 6-9 | 3·4·4·4·4 | 19 | 3,8 | 3 | ⬜ | ⬜ |
-| 6 | Matrisler ve doğrusal denklem sistemleri | 10-13 | 4·3·4·3·4 | 18 | 3,6 | 3 | ⬜ | ⬜ |
-| 7 | Çok değişkenli fonksiyonlar | 14-16 | 4·3·2·3·3 | 15 | 3,0 | 2 | ⬜ | ⬜ |
+| 4 | Üstel ve logaritmik fonksiyonlar | 1-5 | 1·1·1·1·1 | 5 | 1,0 | 0 | ✅ | ✅ |
+| 5 | Limit, süreklilik ve türev | 6-9 | 3·4·4·4·4 | 19 | 3,8 | 3 | ✅ | ✅ |
+| 6 | Matrisler ve doğrusal denklem sistemleri | 10-13 | 4·3·4·3·4 | 18 | 3,6 | 3 | ✅ | ⬜ |
+| 7 | Çok değişkenli fonksiyonlar | 14-16 | 4·3·2·3·3 | 15 | 3,0 | 2 | ✅ | ⬜ |
 | 8 | İktisadi uygulamalar | 17-20 | 4·4·4·4·4 | 20 | 4,0 | 3 | ⬜ | ⬜ |
 
 ## Alt konular
@@ -48,7 +50,7 @@ Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 | Gün | Ünite |
 | --- | ----- |
 | 1 | Kümeler ve sayılar ✅, Fonksiyonlar ✅, Polinom fonksiyonlar ✅, Üstel ve logaritmik fonksiyonlar ✅ |
-| 2 | Limit, süreklilik ve türev |
+| 2 | Limit, süreklilik ve türev ✅ |
 | 3 | Matrisler ve doğrusal denklem sistemleri |
 | 4 | Çok değişkenli fonksiyonlar |
 | 5 | İktisadi uygulamalar |
@@ -76,21 +78,24 @@ Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 - Yarılanma: kalan = başlangıç / 2^(t/T)
 
 **Limit, süreklilik ve türev**
-- Limit: x'i yerine koy.
-- (xⁿ)' = n·xⁿ⁻¹ · (u/v)' = (u'v − uv')/v² · teğet eğimi = f'(a)
+- Limit: x'i yerine koy. Sabitin limiti kendisidir: lim (−2) = −2.
+- (xⁿ)' = n·xⁿ⁻¹ · sabitin türevi 0 · (u/v)' = (u'v − uv')/v² · teğet eğimi = f'(a)
+- f'' = türevin bir kez daha türevi. "f'(a) + f''(a)" sorusunda ikisini ayrı hesapla, sonra topla.
 
 **Matrisler ve doğrusal denklem sistemleri**
-- Matris çarpımı: satır × sütun
+- aij = i. satır, j. sütun · A − 2B: önce B'yi 2 ile çarp, sonra aynı yerdekileri çıkar
+- Matris çarpımı: satır × sütun (çarp, topla); A·A elemanların karesi değildir
 - Birim matris: köşegen 1, gerisi 0 · köşegen: a11, a22, a33
 - det[[a,b],[c,d]] = ad − bc · 3x3: Sarrus
 
 **Çok değişkenli fonksiyonlar**
 - fx alırken y sabit · fxy = önce x'e, sonra y'ye göre türev
+- Sabit tutulan harf tek başınaysa türevi 0, çarpımdaysa katsayı gibi kalır · önce türev al, sayıları en son koy
 
 **İktisadi uygulamalar**
 - Başabaş: x = Sabit / (Fiyat − Değişken) · başabaş fiyatı: p = Değişken + Sabit/x
 - R(x) = p·x · C(x) = Sabit + Değişken·x · P(x) = R − C · marjinal = türev (R', C', P')
-- Piyasa fiyatı: arz = talep → x'i bul, p'yi hesapla. Denge noktası = (x, p).
+- Piyasa fiyatı: arz = talep → x'i bul, p'yi hesapla. Denge noktası = (x, p). "Piyasa fiyatı" sorulursa cevap p'dir, x'te durma.
 - Talep doğrusu: iki noktadan eğim, sonra p = mx + b
 
 ## Notlar

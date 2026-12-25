@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türev çalışma sayfası</title>
+<meta name="claude:search" content="Mobil uyumlu türev ve limit çalışma sayfası: kurallar, adım adım çözümlü örnek, çıkmış sınav soruları ve yeni alıştırma soruları. Şıkka dokununca doğru/yanlış ve kısa çözüm görünür. Üstte kaydırıcıyla teğet doğrusunun eğimini gösteren etkileşimli grafik var; ders notu ve test kartı gibi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1530);--ink:light-dark(#141a33,#e8ebf7);--mut:light-dark(#4d5575,#a7aecb);
+--blue:#1f3a93;--blue2:light-dark(#eef2fc,#18214a);--yel:#ffd23f;--line:light-dark(#dfe4f2,#2a3463);
+--ok:light-dark(#0b7a3e,#5fd394);--bad:light-dark(#c4261d,#ff7b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lexend,Inter,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,8vw,48px)}h2{font-size:clamp(24px,5.5vw,32px);margin-bottom:12px}h3{font-size:18px}
+.w{max-width:880px;margin:0 auto;padding:0 18px}
+header{background:var(--blue);color:#fff;padding:28px 0 20px}
+header p{margin:8px 0 0;color:#d6ddf5;max-width:60ch}
+header b{color:var(--yel)}
+#plot{width:100%;height:230px;display:block;margin-top:16px;touch-action:pan-y}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.ctl input{flex:1;accent-color:var(--yel);height:44px;min-width:160px}
+.read{font:600 18px Lexend,sans-serif;background:var(--yel);color:#141a33;padding:6px 12px;border-radius:8px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto;display:flex;gap:6px;padding:8px 18px;max-width:880px;margin:0 auto;scrollbar-width:none}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:99px;background:var(--blue2);font-weight:600;font-size:15px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--mut);margin:0 0 16px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 2em;align-items:center;gap:10px;font-size:15px}
+.bar i{display:block;height:14px;border-radius:4px;background:var(--blue)}
+.bar i.y{background:var(--yel)}
+.bar b{text-align:end}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.card{background:var(--blue2);border-radius:12px;padding:16px}
+.card h3{margin-bottom:6px}
+.f{font:600 20px Lexend,sans-serif;margin:6px 0;color:var(--ink)}
+.f .hl{background:var(--yel);color:#141a33;padding:0 6px;border-radius:5px}
+.card p{margin:4px 0;color:var(--mut);font-size:15px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font:600 15px Lexend}
+.steps code,.q code{font:600 16px Lexend,sans-serif;background:var(--blue2);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+.ans{margin-top:12px;padding:12px 14px;border-left:4px solid var(--yel);background:var(--blue2);border-radius:0 8px 8px 0}
+.filt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+button{font:inherit;cursor:pointer}
+.filt button{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:9px 14px;border-radius:99px;min-height:44px;font-size:15px}
+.filt button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.qs{display:grid;gap:14px}
+.q{border:1px solid var(--line);border-radius:12px;padding:16px}
+.q .t{display:flex;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-bottom:6px}
+.q .t span{background:var(--blue2);padding:2px 8px;border-radius:99px}
+.q .t .new{background:var(--yel);color:#141a33;font-weight:600}
+.q .s{font-size:17px;font-weight:600;margin-bottom:10px}
+.opts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.opts button{min-height:48px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:4px;font-size:15px;overflow-wrap:anywhere}
+.opts button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.opts button.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.opts.wide{grid-template-columns:minmax(0,1fr)}
+.opts.wide button{text-align:start;padding:10px 12px}
+.sol{display:none;margin-top:10px;font-size:15px}
+.q.done .sol{display:block}
+.sol .r{font-weight:600}.sol .r.ok{color:var(--ok)}.sol .r.bad{color:var(--bad)}
+.score{font:600 18px Lexend;margin:0 0 12px}
+.reset{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:10px 14px;min-height:44px;margin-top:14px}
+.kart{background:var(--blue);color:#fff;border-radius:14px;padding:18px}
+.kart ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.kart b{color:var(--yel)}
+footer{padding:24px 0 40px;color:var(--mut);font-size:14px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="w">
+<h1>Türev: sınavda 4 soru</h1>
+<p>Her finalde <b>6–9. sorular</b> limit ve türev, 17–20 arasında da bir <b>marjinal</b> sorusu çıkıyor. Hepsi aynı fikre dayanır: <b>türev = eğim</b>.</p>
+<svg id="plot" role="img" aria-label="f(x)=x² eğrisi ve seçilen noktadaki teğet doğrusu"></svg>
+<div class="ctl">
+<label for="a">Noktayı kaydır</label>
+<input id="a" type="range" min="-2" max="2" step="0.5" value="1">
+<span class="read" id="rd">f'(1) = 2</span>
+</div>
+<p>f(x) = x² için f'(x) = 2x. Teğet doğrusunun eğimi her noktada f'(a)'ya eşit.</p>
+</div>
+</header>
+
+<nav><div class="scroll">
+<a href="#dagilim">Ne çıkıyor</a><a href="#kurallar">Kurallar</a><a href="#ornek">Çözümlü örnek</a><a href="#cikmis">Çıkmış sorular</a><a href="#alistirma">Alıştırma</a><a href="#kart">Özet kart</a>
+</div></nav>
+
+<main class="w">
+<section id="dagilim">
+<h2>Limit en çok, sonra marjinal</h2>
+<p class="lead">2022–2026 finallerindeki 24 soru, türlerine göre:</p>
+<div class="bars" id="bars"></div>
+</section>
+
+<section id="kurallar">
+<h2>Ezberlenecek 6 kural</h2>
+<p class="lead">Sorular hesap ağırlıklı; bu kurallarla hepsi çözülüyor.</p>
+<div class="cards" id="rules"></div>
+</section>
+
+<section id="ornek">
+<h2>Bölüm kuralı, adım adım</h2>
+<p class="lead">İki kez çıkan soru (23-9 ve 25-7): f(x) = (x+1)/(5x−4) ise f'(1) kaçtır?</p>
+<ol class="steps">
+<li><div>Pay ve paydayı ayır: <code>u = x+1</code>, <code>v = 5x−4</code>. Türevleri: <code>u' = 1</code>, <code>v' = 5</code>.</div></li>
+<li><div>Kurala koy: <code>(u'v − uv') / v²</code> = <code>[1·(5x−4) − (x+1)·5] / (5x−4)²</code></div></li>
+<li><div>Payı sadeleştir: <code>5x − 4 − 5x − 5 = −9</code>. Yani <code>f'(x) = −9 / (5x−4)²</code></div></li>
+<li><div>x = 1 koy: payda <code>(5−4)² = 1</code>, sonuç <code>f'(1) = −9</code>. Cevap C.</div></li>
+</ol>
+<div class="ans"><b>Püf:</b> Önce payda <b>u'v</b>, sonra eksi <b>uv'</b>. Sırayı karıştırırsan sonucun işareti ters çıkar.</div>
+</section>
+
+<section id="cikmis">
+<h2>Çıkmış sorular</h2>
+<p class="lead">Şıkka dokun: doğru mu yanlış mı görürsün, altında kısa çözüm açılır. Tekrar eden sorular bir kez yazıldı.</p>
+<div class="filt" id="filt"></div>
+<p class="score" id="sc1"></p>
+<div class="qs" id="past"></div>
+</section>
+
+<section id="alistirma">
+<h2>Aynı kalıpta yeni sorular</h2>
+<p class="lead">Sınavdaki sorulara benzeyen, sayıları değiştirilmiş 8 soru.</p>
+<p class="score" id="sc2"></p>
+<div class="qs" id="new"></div>
+<button class="reset" id="rst">Cevapları sıfırla</button>
+</section>
+
+<section id="kart">
+<h2>Sınavdan önce bir kez oku</h2>
+<div class="kart"><ul>
+<li><b>Limit:</b> x'i yerine koy. Sabitin limiti kendisi: lim(−2) = −2.</li>
+<li><b>(xⁿ)' = n·xⁿ⁻¹</b> · sabitin türevi 0 · (7x)' = 7</li>
+<li><b>(u/v)' = (u'v − uv') / v²</b></li>
+<li><b>f''</b> = türevin bir daha türevi. f'(a) + f''(a) sorusunda ikisini ayrı hesapla.</li>
+<li><b>Teğet eğimi</b> = f'(a): önce türev, sonra x = a koy.</li>
+<li><b>Marjinal</b> gelir/maliyet/kâr = R'(x), C'(x), P'(x). "Marjinal gelir 0" ise R'(x) = 0 çöz.</li>
+</ul></div>
+</section>
+</main>
+<footer class="w">Kaynak: AÖF YBS Matematik I güz finalleri 2022–2026, A grubu. Alıştırma soruları sınav kalıbına göre yeni yazıldı.</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+
+/* dağılım */
+const dist=[["Limit (yerine koy)",8],["Marjinal (türev)",5,1],["Teğet eğimi f'(a)",3],["Bölüm kuralı",3],["f' veya f'' ifadesi",3],["f'(a) ± f''(a)",2]];
+$('bars').innerHTML=dist.map(([n,c,y])=>`<div class="bar"><span>${n}</span><i class="${y?'y':''}" style="width:${c/8*100}%"></i><b>${c}</b></div>`).join('');
+
+/* kurallar */
+const rules=[
+["Limit","lim<sub>x→2</sub> (x⁴−1) = <span class=hl>15</span>","Polinom ve kesirde x'i yerine koy. Payda 0 olmuyorsa iş bitti."],
+["Kuvvet kuralı","(xⁿ)' = <span class=hl>n·xⁿ⁻¹</span>","Üs başa çarpan olur, üs 1 azalır: (5x⁴)' = 20x³."],
+["Sabit ve toplam","(7)' = 0 · (7x)' = 7","Toplamda her terimin türevini ayrı al."],
+["Bölüm kuralı","(u/v)' = <span class=hl>(u'v − uv')/v²</span>","1/(x+1) gibi basitlerde de geçerli: −1/(x+1)²."],
+["İkinci türev","f'' = (f')'","f = x⁵−x → f' = 5x⁴−1 → f'' = 20x³."],
+["Eğim ve marjinal","eğim = <span class=hl>f'(a)</span>","Teğet eğimi ve marjinal gelir/maliyet/kâr aynı işlem: türev al, x'i koy."]];
+$('rules').innerHTML=rules.map(([h,f,p])=>`<div class="card"><h3>${h}</h3><div class="f">${f}</div><p>${p}</p></div>`).join('');
+
+/* sorular: [id, tür, soru, şıklar, doğru index, çözüm] */
+const past=[
+["26-6","Türev","f(x)=x⁴+x³−5x+3 ise f'(x)=?",["x⁵+4x³−5","4x³+3x²−5","6x⁴−2x³+3","16x³+3x²","30x³−2x²−5"],1,"Her terime kuvvet kuralı: 4x³ + 3x² − 5, sabit 3'ün türevi 0."],
+["22-8","Türev","f(x)=7x⁴−5x² ise f'(x)=?",["x³−10x","7x³","7x³−5x","7x³−10x","28x³−10x"],4,"7·4x³ − 5·2x = 28x³ − 10x."],
+["23-8","Türev","f(x)=5x⁴−6x²+7x+1 ise f''(x)=?",["x²−12","20x²−24x","30x²−24x","60x²−12","60x²−24x"],3,"f' = 20x³ − 12x + 7 → f'' = 60x² − 12."],
+["26-8","Teğet","f(x)=4−x⁵ eğrisinin x=1'deki teğet eğimi?",["−3","−4","−5","−6","−7"],2,"f' = −5x⁴ → f'(1) = −5."],
+["24-6","Teğet","f(x)=x⁴−x²+1 eğrisinin x=−1'deki teğet eğimi?",["−2","−1","0","1","2"],0,"f' = 4x³ − 2x → 4(−1) − 2(−1) = −4 + 2 = −2."],
+["22-6","Teğet","f(x)=5x³−4x² eğrisinin x=−2'deki teğet eğimi?",["68","70","72","74","76"],4,"f' = 15x² − 8x → 15·4 + 16 = 76. Negatif x'te işarete dikkat."],
+["25-6","f'±f''","f(x)=x³+7x ise f'(2)−f''(2)=?",["5","6","7","8","9"],2,"f' = 3x²+7 → 19 · f'' = 6x → 12 · 19 − 12 = 7."],
+["24-7","f'±f''","f(x)=x⁵−x ise f'(1)+f''(1)=?",["18","20","22","24","26"],3,"f' = 5x⁴−1 → 4 · f'' = 20x³ → 20 · toplam 24."],
+["25-7 · 23-9","Bölüm","f(x)=(x+1)/(5x−4) ise f'(1)=?",["−7","−8","−9","−10","−11"],2,"[1·(5x−4) − (x+1)·5]/(5x−4)² = −9/(5x−4)² → x=1'de −9."],
+["24-8","Bölüm","f(x)=1/(x+1) ise f'(x)=?",["−5/(x+1)²","−4/(x+1)²","−1/(x+1)²","2/(x+1)²","3/(x+1)²"],2,"u=1, u'=0, v'=1: (0 − 1·1)/(x+1)² = −1/(x+1)²."],
+["26-7 · 24-9","Limit","lim x→0 (x²+5)/(x+1) = ?",["1","2","3","4","5"],4,"x=0 koy: 5/1 = 5."],
+["26-9","Limit","lim x→3 (x+3)/(2x) = ?",["−2","−1","1","2","3"],2,"6/6 = 1."],
+["25-8","Limit","lim x→2 (x⁴−1) = ?",["10","11","12","14","15"],4,"16 − 1 = 15."],
+["25-9 · 22-7","Limit","lim x→4 (4x+1)/(5−x) = ?",["16","17","18","19","20"],1,"17/1 = 17."],
+["23-6","Limit","lim x→1 (3x³+5x) = ?",["2","4","6","8","10"],3,"3 + 5 = 8."],
+["23-7","Limit","lim x→2 (−2) = ?",["4","2","−1","−2","−4"],3,"Sabitin limiti kendisidir: −2."],
+["26-19","Marjinal","P(x)=52x−x²−x³ ise x=2'de marjinal kâr?",["36","38","40","42","46"],0,"P' = 52 − 2x − 3x² → 52 − 4 − 12 = 36."],
+["25-17","Marjinal","R(x)=400x−x² ise x=150'de marjinal gelir?",["100","110","120","125","145"],0,"R' = 400 − 2x → 400 − 300 = 100."],
+["24-19 · 22-18","Marjinal","R(x)=−5x²+300x ise x=25'te marjinal gelir?",["50","80","100","200","250"],0,"R' = −10x + 300 → −250 + 300 = 50."],
+["23-20","Marjinal","R(x)=200x−x²; marjinal geliri 0 yapan x?",["80","85","90","95","100"],4,"R' = 200 − 2x = 0 → x = 100."]];
+
+const fresh=[
+["Y1","Türev","f(x)=3x⁴−2x³+x−6 ise f'(1)=?",["4","5","6","7","8"],3,"f' = 12x³ − 6x² + 1 → 12 − 6 + 1 = 7."],
+["Y2","Teğet","f(x)=x³−4x eğrisinin x=2'deki teğet eğimi?",["8","10","12","−4","4"],0,"f' = 3x² − 4 → 12 − 4 = 8."],
+["Y3","Bölüm","f(x)=(2x+1)/(x−3) ise f'(4)=?",["−9","−7","−5","5","7"],1,"[2(x−3) − (2x+1)·1]/(x−3)² = −7/(x−3)² → x=4'te −7/1 = −7."],
+["Y4","Türev","f(x)=x⁴+2x² ise f''(1)=?",["8","12","14","16","20"],3,"f' = 4x³ + 4x → f'' = 12x² + 4 → 16."],
+["Y5","f'±f''","f(x)=2x³−x² ise f'(1)+f''(1)=?",["8","10","12","13","14"],4,"f' = 6x² − 2x → 4 · f'' = 12x − 2 → 10 · toplam 14."],
+["Y6","Limit","lim x→2 (x²+3x)/(x+3) = ?",["1","2","3","4","5"],1,"(4+6)/5 = 2."],
+["Y7","Marjinal","C(x)=x²+10x+50 ise x=5'te marjinal maliyet?",["10","15","20","25","30"],2,"C' = 2x + 10 → 10 + 10 = 20. Sabit 50'nin türevi 0."],
+["Y8","Marjinal","R(x)=120x−2x²; marjinal geliri 0 yapan x?",["20","25","30","40","60"],2,"R' = 120 − 4x = 0 → x = 30."]];
+
+const L="ABCDE";
+let picks={};
+const card=(q,isNew)=>{
+ const [id,t,s,o,c,sol]=q,p=picks[id],wide=o.some(x=>x.length>6);
+ const done=p!==undefined;
+ return `<div class="q${done?' done':''}" data-t="${t}"><div class="t"><span class="${isNew?'new':''}">${isNew?'Yeni':id}</span><span>${t}</span></div>
+ <div class="s">${s}</div><div class="opts${wide?' wide':''}">${o.map((x,i)=>`<button data-id="${id}" data-i="${i}" class="${done&&i===c?'ok':done&&i===p?'bad':''}" ${done?'disabled':''}>${L[i]}) ${x}</button>`).join('')}</div>
+ <div class="sol">${done?`<span class="r ${p===c?'ok':'bad'}">${p===c?'Doğru.':'Yanlış, doğrusu '+L[c]+'.'}</span> `:''}${sol}</div></div>`};
+let filt="Hepsi";
+const tags=["Hepsi","Limit","Türev","Teğet","f'±f''","Bölüm","Marjinal"];
+const score=(list,el)=>{const a=list.filter(q=>picks[q[0]]!==undefined),r=a.filter(q=>picks[q[0]]===q[4]).length;$(el).textContent=a.length?`${r} / ${a.length} doğru (toplam ${list.length} soru)`:`${list.length} soru`};
+const draw=()=>{
+ $('filt').innerHTML=tags.map(t=>`<button aria-pressed="${t===filt}" data-f="${t}">${t}</button>`).join('');
+ $('past').innerHTML=past.filter(q=>filt==="Hepsi"||q[1]===filt).map(q=>card(q,0)).join('');
+ $('new').innerHTML=fresh.map(q=>card(q,1)).join('');
+ score(past,'sc1');score(fresh,'sc2');
+};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.f){filt=b.dataset.f;draw();return}
+ if(b.dataset.id){picks[b.dataset.id]=+b.dataset.i;draw();save()}
+});
+$('rst').onclick=()=>{picks={};draw();save()};
+const KEY='turev-picks';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(picks))}catch(e){}};
+const start=d=>{try{picks=d?.picks||JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){picks={}}draw()};
+window.claude?.hot?.snapshot?.(()=>({picks}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+/* grafik */
+const svg=$('plot'),inp=$('a');
+const plot=()=>{
+ const W=svg.clientWidth,H=svg.clientHeight,a=+inp.value;
+ const X=x=>(x+2.6)/5.2*W,Y=y=>H-14-(y+0.6)/5*(H-24);
+ let d='';for(let x=-2.3;x<=2.31;x+=0.05)d+=(d?'L':'M')+X(x).toFixed(1)+' '+Y(x*x).toFixed(1);
+ const m=2*a,ya=a*a,x1=a-1.3,x2=a+1.3;
+ const grid=[-2,-1,0,1,2].map(x=>`<line x1="${X(x)}" x2="${X(x)}" y1="0" y2="${H}" stroke="#ffffff22"/>`).join('');
+ svg.innerHTML=`${grid}<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="#ffffff55"/><line x1="${X(0)}" x2="${X(0)}" y1="0" y2="${H}" stroke="#ffffff55"/>
+ <path d="${d}" fill="none" stroke="#fff" stroke-width="3"/>
+ <line x1="${X(x1)}" y1="${Y(ya+m*(x1-a))}" x2="${X(x2)}" y2="${Y(ya+m*(x2-a))}" stroke="#ffd23f" stroke-width="3"/>
+ <circle cx="${X(a)}" cy="${Y(ya)}" r="7" fill="#ffd23f" stroke="#1f3a93" stroke-width="2"/>
+ <text x="${X(2.05)}" y="${Y(4.1)}" fill="#fff" font-size="14" text-anchor="end" font-family="Inter,sans-serif">f(x) = x²</text>
+ <text x="${X(a)+(a<0?-14:14)}" y="${Math.min(Y(ya)+26,H-6)}" text-anchor="${a<0?'end':a>0?'start':'middle'}" fill="#ffd23f" font-size="14" font-weight="600" font-family="Inter,sans-serif">eğim ${m}</text>`;
+ $('rd').textContent=`f'(${a}) = ${m}`;
+};
+inp.addEventListener('input',plot);
+const ro=new ResizeObserver(plot);ro.observe(svg);
+}
+</script>
+</body>
+</html>
