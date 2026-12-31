@@ -1,8 +1,8 @@
 # MAT-I Final Çalışma Planı
 
-**İlerleme:** 7/8 ünite çalışıldı · 45/98 soru çözüldü · 0/6 deneme · Hedef: her denemede 17+/20
+**İlerleme:** 8/8 ünite çalışıldı · 98/98 soru çözüldü · 0/6 deneme · Hedef: her denemede 17+/20
 
-**Kaldığın yer (25.12.2026):** Son ünite olan Ünite 8'in görselleri hazır (`iktisadi-gorsel/`), sırada onu çalışmak var. Bekleyen sorular: Ünite 6 (`matris-gorsel/`, 8. görsel), Ünite 7 (`cok-degiskenli-gorsel/`, 7. görsel), Ünite 8 (`iktisadi-gorsel/`, 8. görsel). Sonra: denemeler.
+**Durum (27.12.2026):** Konular ve sorular bitti. Finalden önce tekrar için denemeler duruyor (0/6).
 
 ## Ünite tablosu
 
@@ -15,9 +15,9 @@ Sıra: kitabın ünite sırası. Veriler son 5 sınavdan (2022-2026, toplam 98 s
 | 3 | Polinom fonksiyonlar | 1-13 | 1·2·1·3·1 | 8 | 1,6 | 0 | ✅ | ✅ |
 | 4 | Üstel ve logaritmik fonksiyonlar | 1-5 | 1·1·1·1·1 | 5 | 1,0 | 0 | ✅ | ✅ |
 | 5 | Limit, süreklilik ve türev | 6-9 | 3·4·4·4·4 | 19 | 3,8 | 3 | ✅ | ✅ |
-| 6 | Matrisler ve doğrusal denklem sistemleri | 10-13 | 4·3·4·3·4 | 18 | 3,6 | 3 | ✅ | ⬜ |
-| 7 | Çok değişkenli fonksiyonlar | 14-16 | 4·3·2·3·3 | 15 | 3,0 | 2 | ✅ | ⬜ |
-| 8 | İktisadi uygulamalar | 17-20 | 4·4·4·4·4 | 20 | 4,0 | 3 | ⬜ | ⬜ |
+| 6 | Matrisler ve doğrusal denklem sistemleri | 10-13 | 4·3·4·3·4 | 18 | 3,6 | 3 | ✅ | ✅ |
+| 7 | Çok değişkenli fonksiyonlar | 14-16 | 4·3·2·3·3 | 15 | 3,0 | 2 | ✅ | ✅ |
+| 8 | İktisadi uygulamalar | 17-20 | 4·4·4·4·4 | 20 | 4,0 | 3 | ✅ | ✅ |
 
 ## Alt konular
 
@@ -51,9 +51,9 @@ Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 | --- | ----- |
 | 1 | Kümeler ve sayılar ✅, Fonksiyonlar ✅, Polinom fonksiyonlar ✅, Üstel ve logaritmik fonksiyonlar ✅ |
 | 2 | Limit, süreklilik ve türev ✅ |
-| 3 | Matrisler ve doğrusal denklem sistemleri |
-| 4 | Çok değişkenli fonksiyonlar |
-| 5 | İktisadi uygulamalar |
+| 3 | Matrisler ve doğrusal denklem sistemleri ✅ |
+| 4 | Çok değişkenli fonksiyonlar ✅ |
+| 5 | İktisadi uygulamalar ✅ |
 | 6 | Deneme: çıkmış sınavlar (20 soru / 30 dk) |
 | 7 | Karışık deneme + zayıf ünitelerin tekrarı |
 
