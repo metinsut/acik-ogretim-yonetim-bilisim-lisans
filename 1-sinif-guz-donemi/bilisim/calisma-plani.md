@@ -2,7 +2,7 @@
 
 **İlerleme:** 6/8 ünite çalışıldı · 70/100 soru çözüldü · 0/6 deneme · Hedef: her denemede 16+/20
 
-**Kaldığın yer (31.12.2026):** Ünite 7 çalışılıyor (`programlama-gorsel/`).
+**Kaldığın yer (31.12.2026):** Ünite 7 çalışılıyor (`programlama-gorsel/`, sorular 8. görselde).
 
 ## Ünite tablosu
 
@@ -122,6 +122,7 @@ Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 - IDE örneği → Visual Studio (Node.js IDE değil, Git/SVN/RCS sürüm kontrolüdür).
 - Metodolojinin amacı → karmaşıklığı azaltmak, hataları önlemek. Tıklama ve dokunmaya tepki veren → olay güdümlü programlama.
 - Diller: Fortran (1954, Backus, IBM, bilimsel) · `using System; Console.WriteLine` → C# · işletim sistemleri ve Photoshop → C/C++ · deklaratif → LISP, SQL.
+- Kitabın testinden: yaşam döngüsü → planlama, analiz, tasarım, geliştirme, dağıtım, bakım (güncelleme DEĞİL). Yorumlanan → JavaScript, Python, PHP, Ruby; derlenen → Fortran, Pascal, Basic, C, C++, Java, C#. BIOS programlama dili DEĞİL. C++ → 1980'ler. İşlevsel yaklaşımın ilk dili → LISP. Saf, değişmez, yüksek seviye işlevler → işlevsel programlama (kitabın 11. soru anahtarı D diyor, konu anlatımına göre doğrusu C).
 
 **Yönelimler**
 - Schumpeter → buluş → yenilik → yayılma.
