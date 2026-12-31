@@ -1,8 +1,8 @@
 # Bilişim Teknolojileri Final Çalışma Planı
 
-**İlerleme:** 5/8 ünite çalışıldı · 55/100 soru çözüldü · 0/6 deneme · Hedef: her denemede 16+/20
+**İlerleme:** 6/8 ünite çalışıldı · 70/100 soru çözüldü · 0/6 deneme · Hedef: her denemede 16+/20
 
-**Kaldığın yer (31.12.2026):** Ünite 6 çalışılıyor (`guvenlik-gorsel/`, sorular 8. görselde).
+**Kaldığın yer (31.12.2026):** Ünite 7 çalışılıyor (`programlama-gorsel/`).
 
 ## Ünite tablosu
 
@@ -15,7 +15,7 @@ Sıra: kitabın ünite sırası. Veriler son 5 güz sınavından (2022-2026, 100
 | 3 | İşletim sistemleri ve dosya yönetimi | 2·2·2·2·2 | 10 | 2,0 | 1 | ✅ | ✅ |
 | 4 | Uygulama yazılımları | 2·2·2·2·2 | 10 | 2,0 | 1 | ✅ | ✅ |
 | 5 | İnternet ve mobil teknolojiler | 3·3·3·3·3 | 15 | 3,0 | 3 | ✅ | ✅ |
-| 6 | İletişim altyapısı ve güvenlik | 3·3·3·3·3 | 15 | 3,0 | 3 | ⬜ | ⬜ |
+| 6 | İletişim altyapısı ve güvenlik | 3·3·3·3·3 | 15 | 3,0 | 3 | ✅ | ✅ |
 | 7 | Bilgisayar programlama | 3·3·3·3·3 | 15 | 3,0 | 3 | ⬜ | ⬜ |
 | 8 | Yönelimler | 3·3·3·3·3 | 15 | 3,0 | 4 | ⬜ | ⬜ |
 
@@ -51,7 +51,7 @@ Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 | --- | ----- |
 | 1 | Bilişim teknolojilerinin gelişimi ✅, Bilgisayar donanımı ✅ |
 | 2 | İşletim sistemleri ve dosya yönetimi ✅, Uygulama yazılımları ✅ |
-| 3 | İnternet ve mobil teknolojiler ✅, İletişim altyapısı ve güvenlik |
+| 3 | İnternet ve mobil teknolojiler ✅, İletişim altyapısı ve güvenlik ✅ |
 | 4 | Bilgisayar programlama, Yönelimler |
 | 5 | Deneme: çıkmış sınavlar + karışık deneme, zayıf ünitelerin tekrarı |
 
@@ -112,6 +112,7 @@ Her gün: üniteyi öğren → mini test → bankadan o ünitenin soruları.
 - HTTP, SMTP, FTP, Telnet → uygulama katmanı.
 - Analog: Volt/Hz, dial-up, frekans. Dijital: ikili sistem, ADSL, bit.
 - Port ve IP filtreleme → güvenlik duvarı (firewall). Ağ tasarımı mümkün olduğunca sade olmalı.
+- Kitabın testinden: ağdaki kurallar → protokol. Ana bilgisayar yok, herkes eşit → eşler arası ağ. Ev, okul, bina → LAN. Merkezde hub ya da switch → yıldız. Sırayla dolaşan sinyal → jetonlu geçiş (mantıksal). İlk kablosuz ağ → ALOHANET. Paket anahtarlama, veriye göre ücret → GPRS (2,5G). Zararsız görünen → Truva atı. MAC eşsizdir, IP ağa göre değişir.
 
 **Bilgisayar programlama**
 - Yoğun kodlama ve test → geliştirme aşaması (3 kez sorulmuş!).
